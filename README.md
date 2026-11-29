@@ -45,7 +45,6 @@ This profile documents my ongoing technical development and is updated as new wo
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=plastic&logo=gnubash&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=plastic&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=plastic&logo=apple&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=plastic&logo=sqlite&logoColor=white)
 
 ![Volatility](https://img.shields.io/badge/Volatility-2C3E50?style=plastic)
 ![MemProcFS](https://img.shields.io/badge/MemProcFS-34495E?style=plastic)
